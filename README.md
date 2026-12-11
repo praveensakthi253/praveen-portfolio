@@ -1,6 +1,6 @@
-# Praveen Sakthi — Portfolio
+# Praveen Sakthi: Portfolio
 
-Static portfolio site. No build step.
+My personal portfolio site, covering my security, web and app development projects. It's a static site with no build step.
 
 ## Run locally
 
@@ -8,15 +8,15 @@ Static portfolio site. No build step.
 python3 -m http.server 8812
 ```
 
-Then open http://localhost:8812
+Then open http://localhost:8812.
 
-## To fill in
+## Structure
 
-- Photo: replace `assets/hero-photo-bw.webp` (grayscale) and `assets/hero-photo-colour.webp` (color), 801×1033 cutouts with a transparent background. Card photo: `card/win_sub.webp`.
-- Projects: edit the `PROJECTS` list in `web-developer/`, `app-developer/` and `ui-ux-designer/` `index.html`, and `WORLDS` in `graphic-designer/index.html`.
-- Story placeholders (university, analyst role details) in `index.html`.
+- `index.html`: home page
+- `web-developer/`, `app-developer/`, `ui-ux-designer/`: project pages, each driven by a `PROJECTS` list in its `index.html`
+- `graphic-designer/`: design work, driven by the `WORLDS` list
+- `assets/`: images
 
-## Deploy on Render
+## Deploy
 
-This repo includes `render.yaml`. In Render: **New → Blueprint**, pick this repo, and apply.
-Or **New → Static Site** with an empty build command and publish directory `.`.
+`render.yaml` deploys it as a static site on Render (New → Blueprint).
